@@ -4,14 +4,20 @@
 
 ## 下载与查看
 
-- [下载 V5.2 完整分享包](https://github.com/23mnals/aisee-brand-kit/releases/download/v5.2-20261120/aisee-v5.2-share.zip) · 2026-11-20
-- [查看 V5.2 发布记录](https://github.com/23mnals/aisee-brand-kit/releases/tag/v5.2-20261120) · [浏览所有版本](https://github.com/23mnals/aisee-brand-kit/releases)
+- [下载 V5.2 完整分享包](https://github.com/23mnals/aisee-brand-kit/releases/download/v5.2-20261125/aisee-v5.2-share.zip) · 2026-11-25
+- [查看本次发布记录](https://github.com/23mnals/aisee-brand-kit/releases/tag/v5.2-20261125) · [浏览所有版本](https://github.com/23mnals/aisee-brand-kit/releases)
 
 解压分享包后，在浏览器打开 `AISEE-brand-handbook.html`。将 `aisee-brand-originals.zip` 与 HTML 保持在同一目录，即可按手册第 14 章的提示取用品牌原件。
 
 仓库也提供单独的 [主手册 HTML](../v5-2/AISEE-brand-handbook.html)，下载后可离线浏览。
 
 ## 主要更新
+
+### 2026-11-25 · V5.2 人物动效与素材更新
+
+- **人物系统**　第 09 章现有 13 个色组、78 款小 see，新增亮蓝色组与方形头像。第 14 章可按颜色筛选，开启「动作预览」后可播放 78 款动作，含 5 段五人 Banner 动作。详情支持自动播放和重播。
+- **素材画廊**　收录 11 张历史 X 帖子设计和 4 张胸牌样机，分享包附带 158 项原件。刷新后保留当前素材分类及角色与贴纸的子标签。历史 X 帖子设计的实际发布状态待核对。
+- **阅读体验**　第 01 章加入小 see「拖着走」吊牌动效。手册保留同页中英文切换、去时间版封面与桌面小 see 光标。
 
 ### 2026-11-20 · V5.2 首次入库
 
