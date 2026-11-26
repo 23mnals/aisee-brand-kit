@@ -1,0 +1,30 @@
+<svg class="name-placard-scene scene-@RAYS@" viewBox="0 0 382 194" role="img" aria-label="小 see 牵着写有 @TERM@ 的黄色吊牌">
+  <defs>
+    <clipPath id="iris-@ID@"><path d="M79 106C97 86 131 83 151 98Q160 105 156 110C140 128 97 132 79 111Q76 108 79 106Z"/></clipPath>
+  </defs>
+  <g data-part="tag" transform="translate(225 157)">
+    <g data-part="tagSurface">
+      <path class="paper-shadow" d="M-5 14C42 22 95 16 120 4C116 17 102 23 72 23H-2Z"/>
+      <path class="paper" d="M-4-17C21-17 59-20 95-24Q107-26 111-16L119 4C110 17 79 22 58 22H-4Q-14 22-14 12V-7Q-14-16-4-17Z"/>
+      <circle class="eyelet" r="6.1"/>
+      <text class="tag-word" x="55" y="-1" text-anchor="middle" dominant-baseline="central" transform="rotate(-5 55 -1)">@TERM@</text>
+    </g>
+  </g>
+  <path data-part="farArm" class="line" d="M184 133C197 134 199 147 209 155"/>
+  <g data-part="torso">
+    <path class="character-fill" transform="translate(-43 -25) scale(1.16)" d="@BODY@"/>
+    <g data-part="eye">
+      <path class="eye-paper" d="M79 106C97 86 131 83 151 98Q160 105 156 110C140 128 97 132 79 111Q76 108 79 106Z"/>
+      <g clip-path="url(#iris-@ID@)"><circle data-part="pupil" class="ink" cx="142" cy="102" r="10.1"/></g>
+    </g>
+  </g>
+  <path data-part="nearArm" class="line" d="M57 134C43 130 39 116 37 103"/>
+  <path data-part="link" class="line" d="M214 155Q219 154 225 157"/>
+  <g data-part="freeHand" transform="translate(37 103)"><circle class="hand" r="6.1"/></g>
+  <g data-part="grippingHand" transform="translate(209 155)"><circle class="hand" r="6.5"/></g>
+  <g data-part="rays" class="rays" opacity=".9">
+    <path class="see-rays" d="M40 67 24 61M47 53 35 40M61 46 57 28"/>
+    <path class="seen-rays" d="M151 34Q158 26 166 32M167 45Q175 42 181 49"/>
+  </g>
+  <path data-part="ticks" class="line tag-ticks" opacity=".7" transform="translate(341 165)" d="M5 1 18-6M8 8 23 4"/>
+</svg>

@@ -1,0 +1,11 @@
+/* Keep the full-screen blur static while the artwork and panel move. */
+#gallery-viewer::backdrop,
+#gallery-viewer.is-closing::backdrop {
+  animation: none;
+}
+
+html:has(#gallery-viewer[open]) {
+  scrollbar-gutter: stable;
+}
+
+#top .contents h2 + a { margin-top: 4px; }

@@ -1,0 +1,31 @@
+:root {
+  --book-heading-font: Gotu, "Noto Sans SC", sans-serif;
+  --book-copy-font: Karla, "Noto Sans SC", sans-serif;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--book-copy-font);
+}
+
+h1, h2, h3, h4, h5, h6,
+.name-caption-title,
+.template-family > summary,
+.steps > li > strong,
+.family-character > figcaption:has(> span:not([hidden], :empty)) {
+  font-family: var(--book-heading-font);
+}
+
+.template-family > summary span,
+.family-character > figcaption,
+.family-character > figcaption span,
+.family-heading h4,
+.nav-group h2,
+.crew-card-copy:not(:has(> .character-setting:not([hidden], :empty))) > h4,
+.gallery-info:not(:has(> .gallery-description:not([hidden], :empty))) #gallery-title,
+.aisee-dialog__main:has(> .aisee-dialog__content > .crew-dialog-details[hidden]) #asset-preview-title {
+  font-family: var(--book-copy-font);
+}

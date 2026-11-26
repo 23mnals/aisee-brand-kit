@@ -1,0 +1,48 @@
+.nav-group a[aria-current="location"],
+.nav-group a[aria-current="location"]:hover {
+  color: var(--ink);
+  font-weight: 600;
+  background: transparent;
+  box-shadow: none;
+}
+
+.chapter-location-dot,
+.chapter-arc-dot {
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  pointer-events: none;
+}
+
+.chapter-location-dot { visibility: hidden; }
+.nav-group a[aria-current="location"] .chapter-location-dot { visibility: visible; }
+.sidebar.chapter-arc-active .nav-group a .chapter-location-dot { visibility: hidden; }
+.chapter-arc-dot { position: fixed; top: 0; left: 0; z-index: 45; color: #111; }
+
+.nav-group a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.book-sound-toggle .aisee-toggle {
+  position: relative;
+  min-height: 36px;
+  padding-inline: 10px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.mobile-bar .book-sound-toggle { margin-inline-start: auto; flex: none; }
+.mobile-bar #menu-toggle { margin-inline-start: 0; flex: none; }
+
+@media (max-width: 480px) {
+  .mobile-bar { gap: 10px; }
+  .mobile-bar .book-sound-toggle .aisee-toggle { padding-inline: 6px; }
+}
+
+@media (max-width: 359px) {
+  .mobile-bar .book-sound-toggle .aisee-toggle__label { display: none; }
+}
+

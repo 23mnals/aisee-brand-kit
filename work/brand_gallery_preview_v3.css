@@ -1,0 +1,33 @@
+#chapter-14 #asset-results .asset-list[data-masonry] {
+  --gallery-columns: 3;
+  --gallery-gap: 16px;
+  position: relative;
+  display: block;
+}
+
+#chapter-14 #asset-results .asset-list[data-masonry] > .asset {
+  position: absolute;
+  inset-block-start: var(--card-top);
+  inset-inline-start: var(--card-left);
+  width: var(--card-width);
+}
+
+#chapter-14 #asset-results .asset-list[data-masonry] .thumb {
+  aspect-ratio: var(--card-ratio);
+}
+
+@media (min-width: 1800px) {
+  #chapter-14 #asset-results .asset-list[data-masonry] { --gallery-columns: 4; }
+}
+
+@media (max-width: 1100px) {
+  #chapter-14 #asset-results .asset-list[data-masonry] { --gallery-columns: 2; }
+}
+
+@media (max-width: 700px) {
+  #chapter-14 #asset-results .asset-list[data-masonry] { --gallery-gap: 12px; }
+}
+
+@media (max-width: 340px) {
+  #chapter-14 #asset-results .asset-list[data-masonry] { --gallery-columns: 1; }
+}

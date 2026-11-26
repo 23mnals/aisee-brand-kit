@@ -1,0 +1,13 @@
+.name-placard-scene .character-fill { fill: #c9fe12; }
+.name-placard-scene .eye-paper, .name-placard-scene .eyelet { fill: white; }
+.name-placard-scene .ink { fill: #111; }
+.name-placard-scene .line { fill: none; stroke: #111; stroke-width: 3.1; stroke-linecap: round; stroke-linejoin: round; }
+.name-placard-scene .hand { fill: white; stroke: #111; stroke-width: 3.1; }
+.name-placard-scene .paper { fill: #ffe253; }
+.name-placard-scene .reverse .paper { fill: #f4cd3e; }
+.name-placard-scene .reverse .tag-word { opacity: 0; }
+.name-placard-scene .tag-word { fill: #111; font: 800 38px Karla, sans-serif; letter-spacing: -.7px; }
+.name-placard-scene .paper-shadow { fill: #111; }
+.name-placard-scene .rays { color: #ffd941; stroke: currentColor; fill: none; stroke-linecap: round; stroke-width: 5.8; }
+.name-placard-scene:not(.scene-see) .see-rays, .name-placard-scene:not(.scene-seen) .seen-rays { display: none; }
+.name-placard-scene .tag-ticks { stroke-width: 2.3; }

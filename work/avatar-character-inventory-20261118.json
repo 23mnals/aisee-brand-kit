@@ -1,0 +1,576 @@
+{
+  "date": "2026-11-18",
+  "policy": "已有头像优先；颜色分行；同色人物统一主体，配饰与表情可以变化；缺头像旧人物后置，不继续逐号批量精修",
+  "source": "/Users/ccbakala/Documents/ui/aisee/头像",
+  "avatarFiles": 46,
+  "squareFiles": 22,
+  "circleFiles": 24,
+  "families": [
+    {
+      "name": "柠檬绿",
+      "hex": "#C9FE12",
+      "avatars": [
+        {
+          "file": "序号23.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号23.png",
+          "sha256": "fb2a02251bfc392efad4569b9dd82d3ee9ac5ac20d374a5f7c8b1d79890821d3",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "序号39.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号39.png",
+          "sha256": "da4d7b01ae774fcb39cd72df702424920831c1687d69847c441add279a192963",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号34.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号34.png",
+          "sha256": "f50db6eb577734cd38ce2992dc0dfbee79150c4d54f20e85a8e4cee0ed641f3b",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号41.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号41.png",
+          "sha256": "82d5cc53c233f3214f2cf2e1b474719c0fb6bdfb4e0993e6a9da04cdc8fba9a0",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [
+        "A02-analysis",
+        "A06-checklist",
+        "A12-crown",
+        "A21-surprise-box",
+        "A26-brand-flag",
+        "A31-cloud",
+        "B03-beanie",
+        "B11-reading",
+        "B14-brand-flag",
+        "B22-graduate"
+      ],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "青柠绿",
+      "hex": "#A5D500",
+      "avatars": [
+        {
+          "file": "序号28.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号28.png",
+          "sha256": "9c8b279014b565176e5555f680a7f57748ef3aa324646e5b8658574f441cd75e",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号43.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号43.png",
+          "sha256": "f82b5f3b758c55b8f7423bccd0d72a3c3ff25e1295466279b819fe37c5b73a73",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号47.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号47.png",
+          "sha256": "857585e87f74ec6e5e302971f1d53c18558c005020cf403e69efe38a7b2ba5a9",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "浅芽绿",
+      "hex": "#D3F6A8",
+      "avatars": [
+        {
+          "file": "序号42.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号42.png",
+          "sha256": "8528fd3c43b0f6562eaa8b5d0d6b7a85ea30a970c11e219a0439218db278f104",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号37.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号37.png",
+          "sha256": "2c0fce0fb69713536871686f8ea8453a7a7da96f3ea5f7f31c05a851cf75c0b9",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "鲜绿",
+      "hex": "#43C65D",
+      "avatars": [
+        {
+          "file": "序号37.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号37.png",
+          "sha256": "d27bd3e7dc5f5442ea7bb0f0747e04270b5e4fb9db305795981bef20bb0074d6",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号32.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号32.png",
+          "sha256": "d3f2576d7637327d2e76a7c8253afa0f20948709fb01b16596b7c021d67d606f",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "深叶绿",
+      "hex": "#426746",
+      "avatars": [
+        {
+          "file": "序号33.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号33.png",
+          "sha256": "0eeee0fda9dcf0cd2bdf9425e49ed931b646563f6a6438a3d0d51182882a298d",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号28.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号28.png",
+          "sha256": "4586e062a4a691365d6e78d9260c6619ea9698374cd368271db4a8b2a36ae1f1",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "浅黄",
+      "hex": "#FCEB63",
+      "avatars": [
+        {
+          "file": "序号34.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号34.png",
+          "sha256": "c8327a18bc3c9b981aff33d35ec5e2a49ee6814d53f67af139d2084e24cdf416",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号29.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号29.png",
+          "sha256": "92f7a8c8560efd0407a08b8d8fdc11de6cfdc2d3b91a4e7e442702e275388ae1",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "亮黄",
+      "hex": "#FFDD06",
+      "avatars": [
+        {
+          "file": "序号44.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号44.png",
+          "sha256": "f7ba20d7e5ee0342b7752417a818792d88d5d165bc0108215ba6768503f7a91d",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号39.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号39.png",
+          "sha256": "988d3c0171295d0b3ab5edaf6f5cddb4278a760f70be1d16054fdb4becc4b95a",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "浅青",
+      "hex": "#90F4F8",
+      "avatars": [
+        {
+          "file": "序号25.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号25.png",
+          "sha256": "95ebe25ed28673499fd393328bdeadd473460d468dd422b254d9ea4b604c536a",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号48.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号48.png",
+          "sha256": "023d8bd29db1a3fb4e5840e98eabf93a006e64a879ec55fee6f56d76c26f9143",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "浅蓝",
+      "hex": "#A7CBF6",
+      "avatars": [
+        {
+          "file": "序号26.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号26.png",
+          "sha256": "04f5261f66933dc45a12164c7bde95cef124c85d467272d61944606e9bd4560c",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "序号35.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号35.png",
+          "sha256": "4fcae4621c43061d30e65434e6a820409e4e03688ac808776fcd2b8be3213868",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号30.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号30.png",
+          "sha256": "cb6423c2b00c7b1656e10c43ac7cfa9994b15c383cccf682173fad05a6f80c5e",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号44.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号44.png",
+          "sha256": "fb0d60bf113bc352c4fca6366f52d6449783b9710bd72f4db57e6e31eabaa0a5",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "亮蓝",
+      "hex": "#4353FF",
+      "avatars": [
+        {
+          "file": "序号40.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号40.png",
+          "sha256": "01c1fb387d323ab69310fc61b1735d16939f6de46dacd4e29b73693b725feba0",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号35.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号35.png",
+          "sha256": "06689a1e719835ea1726f5b4b01f2d55d9ec79e67440e334979827dfdb9eeddd",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "淡紫蓝",
+      "hex": "#A7ACF6",
+      "avatars": [
+        {
+          "file": "序号38.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号38.png",
+          "sha256": "b062acff0ad270dfce4a4a29cad57946d60d98c17362fdc54e390ea1c15f0043",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号33.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号33.png",
+          "sha256": "7398e86d591a3161cb4a46c6e616b3aa2c22b35196349235d60328bc4f45f86b",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "亮紫",
+      "hex": "#8D57EA",
+      "avatars": [
+        {
+          "file": "序号27.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号27.png",
+          "sha256": "00e54a1fdf9bf80e613afd8c1ffb67a608246164b34939c6e3f49f275fd13503",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号42.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号42.png",
+          "sha256": "17aa130452f5dbc3c9b27e950c6e8d1ee01a28a722b82012ad4b5bae70e95f5e",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "浅粉",
+      "hex": "#FFB9B9",
+      "avatars": [
+        {
+          "file": "序号43.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号43.png",
+          "sha256": "cade15dfdbf952c717e67cfb59e95168ef2bb8f4c5e4a2d7f8cab2a55b15e43b",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号38.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号38.png",
+          "sha256": "257cef2cd34c789c89fe2b4f9b473c7a08caa78867c7fba7699dd42054590493",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "亮粉",
+      "hex": "#FF88B5",
+      "avatars": [
+        {
+          "file": "序号29.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号29.png",
+          "sha256": "c5e3e8a5d2bf1e1d73bca24cbd9858f14ac7c72bdea05fab78edce0367c87313",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号25.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号25.png",
+          "sha256": "259aef472c8a894b30ee999a3af2439623ff9f8d4db9395529d47742f301d303",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号40.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号40.png",
+          "sha256": "3b7507c763de37c6e5f8d22b0ed960b2e5c0bfdf661b90aaececc5dd13914b15",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "珊瑚红",
+      "hex": "#FC594C",
+      "avatars": [
+        {
+          "file": "序号36.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号36.png",
+          "sha256": "c968e97552cdf74f454c873bfe912877c1c71503a4efee646ddd6bd1f593ea98",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号31.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号31.png",
+          "sha256": "cb92117e01aa5c43915b893b09674ea67ee4531ef96059101e5f9206e763d001",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "正红",
+      "hex": "#E93A2C",
+      "avatars": [
+        {
+          "file": "序号30.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号30.png",
+          "sha256": "730dae31744a374eb2d9960a30d62a5ae27e9f3eda267b9cb7d153b56f969faf",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号27.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号27.png",
+          "sha256": "04871ead3b11a34f7168ea55dbcac1f38431343024d235b15310858bc302de24",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "橙色",
+      "hex": "#FF7A06",
+      "avatars": [
+        {
+          "file": "序号31.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号31.png",
+          "sha256": "acc1e2c8c43eeb32b90275148b96d7cc33686808e75743aa5bef51e4b336cc66",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号26.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号26.png",
+          "sha256": "f664235ee60446d387b4cb8e3691d38a96594cbf833ccab68ae3f9de6a0932dd",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "橙红",
+      "hex": "#EC5212",
+      "avatars": [
+        {
+          "file": "序号41.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号41.png",
+          "sha256": "fe5388668d75cd36d5fdeded507f043d3cb23624aafb3eadc04c4af0231bb3a3",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号36.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号36.png",
+          "sha256": "6560fa2710d01672bed8ea4f41157db9214906d8724f129a532482552d453ae2",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "浅雾灰",
+      "hex": "#EFF2F6",
+      "avatars": [
+        {
+          "file": "序号24.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号24.png",
+          "sha256": "12dac78a5882afc329206d6bef793958aaa4b41653616f797ef7046993c01c63",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        },
+        {
+          "file": "circle/序号45.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号45.png",
+          "sha256": "59d137ed9668bd74a7fd3587826f17d7f58d8e0e046e3d6132f760054bd4dca8",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "蓝灰",
+      "hex": "#E1E9F2",
+      "avatars": [
+        {
+          "file": "circle/序号46.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/circle/序号46.png",
+          "sha256": "28aacf06da7c92965680be3a53d218ffd20073c3ef7c6b6813afea94e6d41fa5",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    },
+    {
+      "name": "墨黑",
+      "hex": "#111111",
+      "avatars": [
+        {
+          "file": "序号32.png",
+          "path": "/Users/ccbakala/Documents/ui/aisee/头像/序号32.png",
+          "sha256": "d61838c626ff04407b347a5a17c30ba09a0e06ba13bec95601cb5134a98de5ee",
+          "requiredCharacterStatus": "not-yet-reviewed-as-avatar-derived-character"
+        }
+      ],
+      "oldCharactersSharingDeclaredColour": [],
+      "mappingStatus": "avatar-is-authority; matching colour alone does not establish expression correspondence"
+    }
+  ],
+  "legacyColourGroups": [
+    {
+      "hex": "#FFE253",
+      "characterIds": [
+        "A01-hello",
+        "A13-fitness",
+        "A16-coffee",
+        "A22-chef",
+        "A27-shine",
+        "B01-hello",
+        "B09-surprise-box",
+        "B12-sprout",
+        "B21-telescope"
+      ],
+      "hasExactDeclaredAvatarColour": false
+    },
+    {
+      "hex": "#C9FE12",
+      "characterIds": [
+        "A02-analysis",
+        "A06-checklist",
+        "A12-crown",
+        "A21-surprise-box",
+        "A26-brand-flag",
+        "A31-cloud",
+        "B03-beanie",
+        "B11-reading",
+        "B14-brand-flag",
+        "B22-graduate"
+      ],
+      "hasExactDeclaredAvatarColour": true
+    },
+    {
+      "hex": "#CDA1EF",
+      "characterIds": [
+        "A03-music",
+        "A08-scarf",
+        "A14-goggles",
+        "A18-idea",
+        "A28-speed",
+        "B04-analysis",
+        "B13-hero-cape",
+        "B24-swim"
+      ],
+      "hasExactDeclaredAvatarColour": false
+    },
+    {
+      "hex": "#FFF0D7",
+      "characterIds": [
+        "A04-laptop",
+        "A10-reading",
+        "A20-camera",
+        "A25-party",
+        "A32-astronaut",
+        "B02-laptop",
+        "B10-sunglasses",
+        "B18-cheer",
+        "B20-astronaut"
+      ],
+      "hasExactDeclaredAvatarColour": false
+    },
+    {
+      "hex": "#97D6F3",
+      "characterIds": [
+        "A05-cap",
+        "A09-magic",
+        "A15-paper-plane",
+        "A19-sprout",
+        "A24-books",
+        "A30-code",
+        "B05-music",
+        "B07-spark",
+        "B15-party",
+        "B23-paper-plane"
+      ],
+      "hasExactDeclaredAvatarColour": false
+    },
+    {
+      "hex": "#FF8D79",
+      "characterIds": [
+        "A07-spark",
+        "A11-megaphone",
+        "A17-sleep",
+        "A23-sunglasses",
+        "A29-headset",
+        "B06-star",
+        "B16-idea"
+      ],
+      "hasExactDeclaredAvatarColour": false
+    },
+    {
+      "hex": "#F5A1CE",
+      "characterIds": [
+        "B08-pencil",
+        "B17-analytics"
+      ],
+      "hasExactDeclaredAvatarColour": false
+    },
+    {
+      "hex": "#8BE2D1",
+      "characterIds": [
+        "B19-camera"
+      ],
+      "hasExactDeclaredAvatarColour": false
+    }
+  ],
+  "approvedPoseReferences": [
+    "A01-hello",
+    "A02-analysis"
+  ],
+  "note": "原稿声明配色与位图实际取色不同。颜色相同也须逐个检查眼形、视线与身份，不把未核对角色标记为已有对应人物。"
+}

@@ -1,0 +1,14 @@
+/* The moving artwork must be able to start outside its final stage. */
+#gallery-viewer .gallery-stage {
+  overflow: visible;
+}
+
+#gallery-viewer .gallery-art {
+  position: relative;
+  z-index: 1;
+  transform-origin: center;
+}
+
+#gallery-viewer :is(.gallery-close, .gallery-stepper) {
+  z-index: 2;
+}
