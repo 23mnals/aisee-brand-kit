@@ -33,7 +33,14 @@
   outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
-.see-apex-angle input { width: 56px; margin: 0; accent-color: var(--ink); }
+.see-apex-angle input {
+  width: clamp(96px, 9vw, 128px);
+  height: 36px;
+  margin: 0;
+  accent-color: var(--ink);
+  cursor: ew-resize;
+  touch-action: none;
+}
 .see-apex-angle output { min-width: 4ch; font-variant-numeric: tabular-nums; }
 #chapter-14 .asset-result-tools { flex-wrap: wrap; row-gap: 4px; }
 #chapter-14 .asset-result-tools > .see-variants {
@@ -53,4 +60,5 @@
     margin-inline-start: 0;
   }
   .see-head-options [data-see-head] { min-height: 32px; }
+  .see-apex-angle input { height: 44px; }
 }

@@ -107,6 +107,8 @@ def portable_handbook(page, files, output, original_overrides):
                     size, quality = 740, 75
                 elif asset_id.startswith('deck-'):
                     size, quality = 1600, 86
+                elif asset_id.startswith('merch-packaging-'):
+                    size, quality = 1250, 85
                 elif asset_id.startswith('x-header-'):
                     size, quality = 2100, 84
                 elif asset_id.startswith(('brand-', 'blog-', 'x-post-', 'event-badge-')):

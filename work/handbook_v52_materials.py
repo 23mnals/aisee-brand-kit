@@ -16,7 +16,17 @@ BADGE_MOCKUPS = {
         '胸牌佩戴与横竖版', 'stationery', '展示佩戴位置、横竖版及正反面布局。'),
 }
 
+PACKAGING_MOCKUPS = {
+    'merch-packaging-seen-drawer': (
+        'SEEN 抽屉礼盒', 'merch', '以放大的 SEEN 字样跨越盒套与内盒，展示 T 恤、马克杯和帆布袋的组合包装。'),
+    'merch-packaging-see-foldout': (
+        '小 see 折页包装', 'merch', '展开柠檬绿色折页，小 see 和波浪线串联 T 恤盒、马克杯盒及帆布袋腰封。'),
+    'merch-packaging-eye-window': (
+        '单眼开窗包装', 'merch', '用单眼形开窗和斜切盒面露出产品，搭配黄色或柠檬绿拉片。'),
+}
+
 MOCKUPS = {
+    **PACKAGING_MOCKUPS,
     'tshirt-box-mockup': ('T 恤开窗包装盒', 'merch', 'T 恤正面印花与开窗包装的组合效果。'),
     'mug-box-mockup': ('马克杯与开窗礼盒', 'merch', '马克杯杯身印花与开窗礼盒的组合效果。'),
     'tote-band-mockup': ('帆布袋与包装腰封', 'merch', '帆布提袋印花及纸质包装腰封的组合效果。'),

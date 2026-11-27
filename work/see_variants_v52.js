@@ -10,9 +10,12 @@
   const roundOutlines = /* ROUND_OUTLINES */ {};
   const outlineWidth = /* BODY_OUTLINE_WIDTH */ 0;
   const ns = 'http://www.w3.org/2000/svg';
-  const state = {outline: false, pointed: false, angle: 135};
+  const posterAngle = 105;
+  const state = {outline: false, pointed: false, angle: posterAngle};
   const controls = [];
   const originals = new Map();
+  const nearbyCards = new Set();
+  const imageRevisions = new WeakMap();
   const motionBodies = new WeakMap();
   const controlMarkup = `
     <label class="aisee-toggle" data-color="lime" data-size="16">
@@ -26,8 +29,8 @@
     </div>
     <label class="see-apex-angle" hidden>
       <span>尖顶角度</span>
-      <input type="range" min="100" max="160" step="1" value="135">
-      <output aria-hidden="true">135°</output>
+      <input type="range" min="100" max="160" step="1" value="${posterAngle}">
+      <output aria-hidden="true">${posterAngle}°</output>
     </label>`;
   const bodySelector = 'g[data-part="body"] > path:first-of-type, g[id$="-body-layer-asset-preview"] > path:first-of-type';
   const rounded = value => Number(value.toFixed(2));
@@ -70,31 +73,45 @@
         button.setAttribute('aria-pressed', String((button.dataset.seeHead === 'pointed') === state.pointed));
       }
       angle.hidden = !state.pointed;
-      angle.querySelector('input').value = state.angle;
-      angle.querySelector('input').setAttribute('aria-valuetext', state.angle + '°');
-      angle.querySelector('output').value = state.angle + '°';
+      const range = angle.querySelector('input');
+      const output = angle.querySelector('output');
+      const readout = state.angle + '°';
+      if (range.valueAsNumber !== state.angle) range.value = state.angle;
+      range.setAttribute('aria-valuetext', readout);
+      if (output.value !== readout) output.value = readout;
     }
   }
 
-  // Replace the two curves at the crown and retain the flank, shoulder
-  // joins and base from the original artwork or from the animation frame.
+  // The Signal Feed and rewrite posters use a straight-sided silhouette
+  // with a shallow taper and small fillets. Keep each frame's body anchors.
   function pointedBody(path, angle) {
-    const top = /^(M[^C]+)(C[\d\s.,C-]+)(?=[QHLZ])/.exec(path);
-    if (!top) return path;
-    const curves = top[2].match(/-?(?:\d*\.)?\d+/g).map(Number);
-    if (curves.length < 18 || curves.length % 6) return path;
-    const [x, y] = curves.slice(10, 12);
-    const slope = (180 - angle) * Math.PI / 360;
-    for (const [index, offset, direction] of [[8, 4, -1], [12, 16, 1]]) {
-      const roomX = Math.abs(curves[offset] - x);
-      const roomY = Math.max(0, curves[offset + 1] - y);
-      const length = Math.min(roomX * .64 / Math.cos(slope), roomY * .72 / Math.sin(slope));
-      curves[index] = rounded(x + direction * length * Math.cos(slope));
-      curves[index + 1] = rounded(y + length * Math.sin(slope));
-    }
-    const segments = Array.from({length: curves.length / 6},
-      (_, index) => 'C' + curves.slice(index * 6, index * 6 + 6).join(' '));
-    return top[1] + segments.join(' ') + ' ' + path.slice(top[0].length);
+    const body = /^M([\d\s.,-]+)C([\d\s.,C-]+)Q([\d\s.,-]+)H/.exec(path);
+    if (!body) return path;
+    const numbers = segment => segment.match(/-?(?:\d*\.)?\d+/g).map(Number);
+    const curves = numbers(body[2]);
+    if (curves.length !== 24) return path;
+    const [left] = numbers(body[1]);
+    const right = curves[22];
+    const apex = curves.slice(10, 12);
+    const baseline = numbers(body[3])[3];
+    const width = right - left;
+    const slope = Math.tan((180 - angle) * Math.PI / 360);
+    const inset = width * .065;
+    const shoulder = x => [x, apex[1] + Math.abs(x - apex[0]) * slope];
+    const vertices = [[left, baseline], shoulder(left + inset), apex,
+      shoulder(right - inset), [right, baseline]];
+    const fillets = [.04, .025, .009, .025, .04];
+    const point = ([x, y]) => `${rounded(x)} ${rounded(y)}`;
+    return vertices.map((vertex, index) => {
+      const insetPoint = target => {
+        const dx = target[0] - vertex[0], dy = target[1] - vertex[1];
+        const fraction = width * fillets[index] / Math.hypot(dx, dy);
+        return point([vertex[0] + dx * fraction, vertex[1] + dy * fraction]);
+      };
+      const before = insetPoint(vertices[(index + 4) % 5]);
+      const after = insetPoint(vertices[(index + 1) % 5]);
+      return `${index === 0 ? 'M' : 'L'}${before} Q${point(vertex)} ${after}`;
+    }).join(' ') + 'Z';
   }
 
   function measuredOutline(path) {
@@ -175,6 +192,8 @@
 
   function updateImage(image, id) {
     const current = revision;
+    if (imageRevisions.get(image) === current) return;
+    imageRevisions.set(image, current);
     if (!state.outline && !state.pointed) {
       if (image.getAttribute('src') !== files[id].svg) image.src = files[id].svg;
       return;
@@ -183,7 +202,10 @@
       if (revision === current && image.isConnected) {
         image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
       }
-    }).catch(error => console.error(error));
+    }).catch(error => {
+      if (imageRevisions.get(image) === current) imageRevisions.delete(image);
+      console.error(error);
+    });
   }
 
   function updateGalleryImage() {
@@ -197,8 +219,10 @@
   function updateMotionBody(path) {
     const motion = motionBodies.get(path);
     const current = path.getAttribute('d');
+    if (motion.applied === current && motion.revision === revision) return;
     if (motion.applied !== current) motion.raw = current;
     motion.applied = applyShape(path, motion.raw, motion.outline, Object.hasOwn(roundOutlines, motion.raw));
+    motion.revision = revision;
     if (motion.mask && motion.mask.getAttribute('d') !== motion.applied) {
       motion.mask.setAttribute('d', motion.applied);
     }
@@ -220,14 +244,20 @@
     edited = new Map();
     shapeOutlines = new Map();
     syncControls();
-    for (const art of document.querySelectorAll('.asset-motion-art')) prepareMotion(art);
     if (pendingFrame) return;
     pendingFrame = requestAnimationFrame(() => {
       pendingFrame = 0;
-      for (const [id, card] of cards) {
-        if (!card.hidden) updateImage(card.querySelector('.thumb > img'), id);
+      for (const card of nearbyCards) {
+        if (card.hidden) continue;
+        updateImage(card.querySelector('.thumb > img'), card.dataset.id);
+        const art = card.querySelector('.asset-motion-art');
+        if (art) prepareMotion(art);
       }
-      if (viewer.open) updateGalleryImage();
+      if (viewer.open) {
+        updateGalleryImage();
+        const art = stage.querySelector('.asset-motion-art');
+        if (art) prepareMotion(art);
+      }
     });
   }
 
@@ -240,14 +270,24 @@
   galleryControls.hidden = !libraryTools.hasAttribute('data-character-tools');
   syncControls();
 
-  const visibility = new MutationObserver(changes => {
-    galleryControls.toggleAttribute('hidden', !libraryTools.hasAttribute('data-character-tools'));
-    for (const change of changes) {
-      const card = change.target;
-      if (!card.hidden && cards.has(card.dataset.id)) updateImage(card.querySelector('.thumb > img'), card.dataset.id);
+  const visibleCards = new IntersectionObserver(entries => {
+    for (const {target: card, isIntersecting} of entries) {
+      if (isIntersecting && !card.hidden) {
+        nearbyCards.add(card);
+        updateImage(card.querySelector('.thumb > img'), card.dataset.id);
+        const art = card.querySelector('.asset-motion-art');
+        if (art) prepareMotion(art);
+      } else {
+        nearbyCards.delete(card);
+      }
     }
+  }, {rootMargin: '140px 0px'});
+  for (const card of cards.values()) visibleCards.observe(card);
+
+  const visibility = new MutationObserver(() => {
+    galleryControls.toggleAttribute('hidden', !libraryTools.hasAttribute('data-character-tools'));
   });
-  visibility.observe(results, {attributes: true, attributeFilter: ['hidden', 'data-active-category'], subtree: true});
+  visibility.observe(libraryTools, {attributes: true, attributeFilter: ['data-character-tools']});
 
   const artworkChanges = new MutationObserver(changes => {
     let frameChanged = false;

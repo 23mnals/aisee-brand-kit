@@ -14,7 +14,7 @@ from handbook_v52_foundations import apply_foundations, COPY_SCRIPT
 from handbook_v52_avatar_families import apply_avatar_families
 from handbook_v52_colours import brand_colours
 from handbook_v52_gallery import apply_gallery, gallery_components
-from handbook_v52_materials import MOCKUPS, materials_gallery, register_materials
+from handbook_v52_materials import PACKAGING_MOCKUPS, materials_gallery, register_materials
 from handbook_v52_chapter_nav import apply_chapter_nav
 from handbook_v52_language import LANGUAGE_CONTROL, apply_handbook_languages
 from handbook_v52_typography import TYPE_ROLES, apply_handbook_typography
@@ -426,14 +426,18 @@ crew_end = page.rindex('</div></section>', 0, page.index('<section class="chapte
 page = page[:crew_end]+crew_cases+page[crew_end:]
 
 def featured_applications():
+    def application_group(title, asset_ids, gallery_class):
+        cards = []
+        for asset_id in asset_ids:
+            label = old_items[asset_id]['label']
+            cards.append('<figure class="featured-application">' + preview_button(label, asset_preview(asset_id, label)) +
+                         f'<figcaption>{html.escape(label)}</figcaption></figure>')
+        return (f'<div class="subsection"><h3>{title}</h3><div class="{gallery_class}">' +
+                ''.join(cards) + '</div></div>')
+
     featured = ('blog-ai-see-launch', 'sticker-notebook-bottle-mockup', 'tshirt-box-mockup', 'tote-band-mockup')
-    cards = []
-    for asset_id in featured:
-        label = html.escape(old_items[asset_id]['label'])
-        cards.append('<figure class="featured-application">' + preview_button(label, asset_preview(asset_id, label)) +
-                     f'<figcaption>{label}</figcaption></figure>')
-    return ('<div class="subsection"><h3>精选应用</h3><div class="featured-applications">' +
-            ''.join(cards) + '</div></div>')
+    return (application_group('精选应用', featured, 'featured-applications') +
+            application_group('包装样板', PACKAGING_MOCKUPS, 'featured-applications packaging-applications'))
 
 
 replace_section(11, '应用示例', '查看已上线的 X 头图与精选应用效果。', header_gallery() +
