@@ -23,6 +23,12 @@ PACKAGING_MOCKUPS = {
         '小 see 折页包装', 'merch', '展开柠檬绿色折页，小 see 和波浪线串联 T 恤盒、马克杯盒及帆布袋腰封。'),
     'merch-packaging-eye-window': (
         '单眼开窗包装', 'merch', '用单眼形开窗和斜切盒面露出产品，搭配黄色或柠檬绿拉片。'),
+    'merch-packaging-striped-drawer': (
+        '黑白条纹抽屉礼盒', 'merch', '黑白竖纹覆盖盒套，拉开后露出柠檬绿内盒和 SEEN 单眼图形。'),
+    'merch-packaging-see-seen-window': (
+        'see / seen 开窗包装', 'merch', '眼形开窗露出产品，杯身印 see，帆布袋扣带印 seen。'),
+    'merch-packaging-seen-flip-top': (
+        'SEEN 翻盖礼盒', 'merch', '浅色盒套搭配柠檬绿内盒，马克杯盒内盖、T 恤与帆布袋展示 SEEN 字样。'),
 }
 
 MOCKUPS = {

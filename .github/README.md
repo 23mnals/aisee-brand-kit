@@ -4,14 +4,19 @@
 
 ## 下载与查看
 
-- [下载 V5.2 完整分享包](https://github.com/23mnals/aisee-brand-kit/releases/download/v5.2-20261127/aisee-v5.2-share.zip) · 2026-11-27
-- [查看本次发布记录](https://github.com/23mnals/aisee-brand-kit/releases/tag/v5.2-20261127) · [浏览所有版本](https://github.com/23mnals/aisee-brand-kit/releases)
+- [下载 V5.2 完整分享包](https://github.com/23mnals/aisee-brand-kit/releases/download/v5.2-20261130/aisee-v5.2-share.zip) · 2026-11-30
+- [查看本次发布记录](https://github.com/23mnals/aisee-brand-kit/releases/tag/v5.2-20261130) · [浏览所有版本](https://github.com/23mnals/aisee-brand-kit/releases)
 
 解压分享包后，在浏览器打开 `AISEE-brand-handbook.html`。将 `aisee-brand-originals.zip` 与 HTML 保持在同一目录，即可按手册第 14 章的提示取用品牌原件。
 
 仓库也提供单独的 [主手册 HTML](../v5-2/AISEE-brand-handbook.html)，下载后可离线浏览。
 
 ## 主要更新
+
+### 2026-11-30 · V5.2 包装样板扩充
+
+- **包装样板**　保留前一批三张，依次追加黑白条纹抽屉礼盒、see / seen 开窗包装和 SEEN 翻盖礼盒。第 11 章「包装样板」和第 14 章「包装与周边」均收录六张。
+- **原件与生成源**　三张新增原 PNG 与生成源同步入库。第 14 章可下载六张包装样板的原 PNG，分享包共含 170 份原件。
 
 ### 2026-11-27 · V5.2 尖顶调节与包装样板
 

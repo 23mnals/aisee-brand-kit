@@ -107,6 +107,12 @@ def portable_handbook(page, files, output, original_overrides):
                     size, quality = 740, 75
                 elif asset_id.startswith('deck-'):
                     size, quality = 1600, 86
+                elif asset_id in (
+                    'merch-packaging-striped-drawer', 'merch-packaging-see-seen-window',
+                    'merch-packaging-seen-flip-top',
+                ):
+                    # Fit the additional previews within the offline HTML budget.
+                    size, quality = 1150, 82
                 elif asset_id.startswith('merch-packaging-'):
                     size, quality = 1250, 85
                 elif asset_id.startswith('x-header-'):
